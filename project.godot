@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="삼쩜삼"
+run/main_scene="res://main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Samjjeomsam"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=680
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.055, 0.073, 0.13, 1)
