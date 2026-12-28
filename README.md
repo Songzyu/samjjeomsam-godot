@@ -33,6 +33,26 @@ Godot 설치, 압축 해제, GitHub 로그인이 필요 없습니다.
 
 타이머는 밀리초 단위로 표시하며 판정에도 같은 단위를 사용합니다.
 
+## 실제 게임 화면
+
+### 게임 시작 화면
+
+![삼쩜삼 게임 시작 화면](docs/screenshots/00-home.png)
+
+### 미니게임 10종
+
+| 원 멈추기 | 숫자 카드 |
+| --- | --- |
+| ![원 멈추기 플레이 화면](docs/screenshots/01-circle.png) | ![숫자 카드 플레이 화면](docs/screenshots/02-number-cards.png) |
+| **풍선과 폭탄** | **같은 단어** |
+| ![풍선 터뜨리기와 폭탄 피하기 플레이 화면](docs/screenshots/03-balloons-bombs.png) | ![같은 단어 찾기 플레이 화면](docs/screenshots/04-word-match.png) |
+| **컵 섞기** | **불빛 순서** |
+| ![컵에 숨겨진 별을 확인하는 플레이 화면](docs/screenshots/05-cups.png) | ![불빛 순서를 기억하는 플레이 화면](docs/screenshots/06-memory-lights.png) |
+| **다른 색** | **가위바위보** |
+| ![다른 색깔 찾기 플레이 화면](docs/screenshots/07-odd-color.png) | ![가위바위보 플레이 화면](docs/screenshots/08-rock-paper-scissors.png) |
+| **숫자 짝** | **2.026초** |
+| ![같은 숫자 짝 찾기 플레이 화면](docs/screenshots/09-number-pair.png) | ![2.026초 타이머 플레이 화면](docs/screenshots/10-stopwatch.png) |
+
 ## Godot 프로젝트 실행
 
 소스 코드를 수정하거나 개발하려면 Godot 4.5에서 `project.godot`을 가져온 뒤 F5를 눌러 실행하세요.
